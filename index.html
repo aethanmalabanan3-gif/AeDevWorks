@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aethan John Malabanan | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- Include EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor Circle -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">AE<span>.dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in-up">
+            <p class="greeting">Hello, I'm</p>
+            <h1>Aethan John Malabanan</h1>
+            <!-- Typing Effect Container -->
+            <h2 class="typing-container">
+                <span id="typedText"></span><span class="typing-cursor">|</span>
+            </h2>
+            <p class="bio-short">
+                Building responsive, high-performance web applications and creative digital projects using HTML, CSS,
+                and JavaScript.
+            </p>
+            <div class="hero-buttons">
+                <!-- UPDATE THIS IN YOUR INDEX.HTML -->
+                <a href="Aethan_Malabanan_CV.pdf" class="btn secondary-btn" download>
+                    Download CV <i class="fa-solid fa-download"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-image fade-in-up delay-1">
+            <div class="img-container float-animation">
+                <img src="profile.png" alt="Aethan John Malabanan Portrait" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Metrics / Counter Section -->
+    <section class="metrics-section dark-bg reveal">
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="metric-card">
+                <h3 class="counter" data-target="1200">0</h3>
+                <p>Hours of Coding</p>
+            </div>
+            <div class="metric-card">
+                <h3 class="counter" data-target="100">0</h3>
+                <p>% Responsive</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <p>
+                I am a developer driven by practical digital solutions, clean code, and creative media production. From
+                crafting interactive web applications to optimizing custom digital workflows, I focus on building
+                functional and visually appealing digital experiences.
+            </p>
+        </div>
+    </section>
+    <!-- Tech Marquee Container -->
+    <div class="tech-marquee-wrapper">
+        <div class="tech-marquee">
+            <div class="marquee-content">
+                <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span><i class="fa-brands fa-git-alt"></i> Git</span>
+                <span><i class="fa-brands fa-github"></i> GitHub</span>
+                <span><i class="fa-brands fa-figma"></i> Figma</span>
+                <span><i class="fa-solid fa-code"></i> VS Code</span>
+            </div>
+            <!-- Duplicate content for seamless infinite looping -->
+            <div class="marquee-content" aria-hidden="true">
+                <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span><i class="fa-brands fa-git-alt"></i> Git</span>
+                <span><i class="fa-brands fa-github"></i> GitHub</span>
+                <span><i class="fa-brands fa-figma"></i> Figma</span>
+                <span><i class="fa-solid fa-code"></i> VS Code</span>
+            </div>
+        </div>
+    </div>
+    <!-- Skills Section -->
+    <section id="skills" class="section dark-bg reveal">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-html5 skill-icon"></i> HTML5</span>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="95%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-css3-alt skill-icon"></i> CSS3 / Grid & Flexbox</span>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-js skill-icon"></i> JavaScript (ES6+)</span>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-github skill-icon"></i> Git & GitHub</span>
+                    <span class="skill-percentage">80%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-solid fa-mobile-screen-button skill-icon"></i> Responsive Design</span>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="95%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span><i class="fa-solid fa-paintbrush skill-icon"></i> UI/UX Design & Figma</span>
+                    <span class="skill-percentage">75%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-progress="75%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section reveal">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-code service-icon"></i>
+                <h3>Web Development</h3>
+                <p>Building clean, responsive, and fast-loading websites using modern HTML, CSS, and JavaScript
+                    frameworks.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-mobile-screen service-icon"></i>
+                <h3>UI/UX Implementation</h3>
+                <p>Translating design prototypes into interactive, user-friendly digital interfaces tailored for any
+                    device.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-wrench service-icon"></i>
+                <h3>Website Optimization</h3>
+                <p>Refactoring existing code, fixing bugs, and improving overall site performance and accessibility.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section dark-bg reveal">
+        <h2 class="section-title">Experience & Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Frontend Developer</h3>
+                    <span class="timeline-date">2024 - Present</span>
+                    <p>Developing interactive web applications, focusing on JavaScript logic and modern CSS layouts.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Digital Creator</h3>
+                    <span class="timeline-date">2023 - Present</span>
+                    <p>Producing and editing digital content, focusing on video editing pipelines and community
+                        engagement.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Information Technology Student</h3>
+                    <span class="timeline-date">Ongoing</span>
+                    <p>Studying core programming concepts, algorithms, and software engineering methodologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="community">Community</button>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <div class="project-content">
+                    <h3>Hotel Booking System UI</h3>
+                    <p>A full front-end interface featuring date selection, room galleries, and an interactive
+                        reservation flow built with vanilla JavaScript and CSS Grid.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <div class="project-content">
+                    <h3>Interactive Web App</h3>
+                    <p>A functional browser-based utility application incorporating dynamic state updates, local storage
+                        integration, and DOM manipulation.</p>
+                    <div class="tags">
+                        <span>JavaScript</span><span>CSS Grid</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="community">
+                <div class="project-content">
+                    <h3>Digital Security Initiative Portal</h3>
+                    <p>An educational web resource designed to assist community members with mobile security and digital
+                        awareness.</p>
+                    <div class="tags">
+                        <span>HTML5</span><span>Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUGGESTION 2 FEATURE: Testimonials / Recommendations Section -->
+    <section id="testimonials" class="section dark-bg reveal">
+        <h2 class="section-title">Testimonials & Reviews</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial-card active">
+                <p class="testimonial-text">"Aethan is a highly reliable front-end developer who consistently delivers
+                    clean, responsive code. His attention to detail on user interface design is outstanding!"</p>
+                <div class="testimonial-author">
+                    <h4>Alex Rivera</h4>
+                    <span>Project Coordinator</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Collaborating with Aethan on our web project was seamless. He has a strong
+                    grasp of modern JavaScript and CSS layouts."</p>
+                <div class="testimonial-author">
+                    <h4>Maria Santos</h4>
+                    <span>Lead Designer</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Great communication, top-notch problem solving, and delivered ahead of
+                    schedule. Highly recommended for web development work."</p>
+                <div class="testimonial-author">
+                    <h4>Christian Cruz</h4>
+                    <span>Digital Strategist</span>
+                </div>
+            </div>
+
+            <div class="testimonial-nav">
+                <button id="prevTestimonial" aria-label="Previous Testimonial"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <div class="dots-container" id="testimonialDots"></div>
+                <button id="nextTestimonial" aria-label="Next Testimonial"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section reveal">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <!-- Quick Email Copy Box -->
+        <div class="copy-email-box">
+            <span>aethanmalabanan3@gmail.com</span>
+            <button id="copyEmailBtn" class="copy-btn">
+                <i class="fa-regular fa-copy"></i> <span id="copyBtnText">Copy Email</span>
+            </button>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <input type="text" id="name" name="from_name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" name="reply_to" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn btn-animated" id="submitBtn">
+                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p id="formStatus" class="form-status"></p>
+        </form>
+    </section>
+
+    <!-- Floating Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i
+                    class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i
+                    class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <p>&copy; 2026 Aethan John Malabanan. Built with HTML, CSS, and JS in VS Code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
